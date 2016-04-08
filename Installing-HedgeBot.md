@@ -1,6 +1,6 @@
 # Installing HedgeBot
 
-So you've decided to install HedgeBot on your channel. That's great, but the install procedure is not the same whether you're on Windows or Linux (I haven't tried OS X, but I think that's about the same as Linux).
+So you've decided to install HedgeBot on your channel. That's great, but the install procedure isn't that simple, and it will require to follow some steps described below. Take your time to read that, as doing a mistake can be easily made.
 
 ## Some info before installing
 
@@ -12,9 +12,11 @@ Also, this means that we'll have to install the PHP interpreter before installin
 
 ## Install PHP for command line use
 
+Before installing the bot, we need to install its interpreter, the PHP interpreter (that I'll call "PHP" from now on). But the instructions on how to do that aren't the same on Linux than on Windows. So refer to the good section to find the proper way to install PHP on your system.
+
 ### Installing on Linux
 
-Before installing HedgeBot on Linux, you'll have to get **PHP** running on it. For this, you just need to install it with your favorite package manager. You'll also need to install the **PHP command line utility (PHP-CLI)** to be able to launch the bot directly from the command line.
+Before installing HedgeBot on Linux, you'll have to get **PHP** running on it. For this, you just need to install it with your favorite package manager. You'll also need to install the **PHP command line (PHP-CLI)** to be able to launch the bot directly from the command line.
 
 On Debian, it goes like this (the PHP runtime is installed as a dependency of PHP-CLI) :
 ```
