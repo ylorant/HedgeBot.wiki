@@ -8,7 +8,7 @@ Here is some general info about HedgeBot that is useful to know before beginning
 
 This is a little less convenient than a nice `.exe` to launch, but this solution allows the programming to be way more easier and flexible (that means you can upgrade and extend the bot more easily than if it was a compiled program).
 
-Also, this means that we'll have to install the PHP interpreter before installing the bot, and that's the procedure which is different whether you're on Linux or Windows (or OS X).
+Also, this means that we'll have to install the PHP interpreter before installing the bot, but this step is quite easy to do thankfully.
 
 ## Install PHP for command line use
 
