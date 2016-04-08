@@ -1,5 +1,0 @@
-* [Some info before installing](#some-info-before-installing)
-* [Install PHP for command line use](#install-php-for-command-line-use)
-    * [Installing on Linux](#installing-on-linux)
-    * [Installing on Windows](#installing-on-windows)
-* [Downloading and configuring HedgeBot for first use](#downloading-and-configuring-hedgebot-for-first-use)
