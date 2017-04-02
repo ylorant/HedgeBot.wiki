@@ -24,8 +24,10 @@ Installing PHP on Linux is pretty simple for most cases : you just need to insta
 
 On Debian-based systems, it goes like this (the PHP runtime is installed as a dependency of PHP-CLI) :
 ```
-apt-get install php5-cli
+apt-get install php7.0-cli
 ```
+
+*Note: If the package php7.0-cli isn't found, that could mean that your system only has PHP 5. You can then try installing the package `php5-cli`.*
 
 On Red Hat based systems, it looks like that (like Debian, the runtime is installed as a dependency) :
 ```
@@ -37,17 +39,17 @@ yum install php-cli
 After doing that, you can test that your PHP is correctly installed by typing `php -v` in a console, it should give you something like this :
 ```
 $ php -v
-PHP 5.6.15-1 (cli)
-Copyright (c) 1997-2015 The PHP Group
-Zend Engine v2.6.0, Copyright (c) 1998-2015 Zend Technologies
-    with Zend OPcache v7.0.6-dev, Copyright (c) 1999-2015, by Zend Technologies
+PHP 7.0.16-3 (cli) (built: Feb 22 2017 10:03:06) ( NTS )
+Copyright (c) 1997-2017 The PHP Group
+Zend Engine v3.0.0, Copyright (c) 1998-2017 Zend Technologies
+    with Zend OPcache v7.0.16-3, Copyright (c) 1999-2017, by Zend Technologies
 ```
 
 ### Installing on Windows
 
 *Note: This part has been written using Windows 10 as example.*
 
-Installing HedgeBot on Windows is a bit more complicated. First you have to download manually the last version of PHP from the [Windows binaries section](http://windows.php.net/download/) from the PHP website. The minimal required version is 5.6, the recommended one is 7.0 because it's much faster. You can take the 32-bit or 64-bit variant as you want (Just remember you can't use the 64-bit version on a 32-bit Windows, but the opposite is possible). Take the non-thread safe version as we won't use threads here. Don't download the Debug Pack, just the Zip archive.
+Installing HedgeBot on Windows is a bit more complicated. First you have to download manually the last version of PHP from the [Windows binaries section](http://windows.php.net/download/) from the PHP website. The minimal required version is 5.6, the recommended one is 7.0 or later because it's much faster. You can take the 32-bit or 64-bit variant as you want (Just remember you can't use the 64-bit version on a 32-bit Windows, but the opposite is possible). Take the non-thread safe version as we won't use threads here. Don't download the Debug Pack, just the Zip archive.
 
 When PHP has been downloaded, extract it to a directory on your hard drive (for this tutorial, I will use C:\\php\\, I recommend you to do the same, and I **don't** recommend at all to install it on a removable media such as an USB drive). Then, go into the folder you extracted, and locate the file named `php.ini-development`, and rename it to just `php.ini` (if you can't see the extension, go into your View menu to enable them, or into Folder Options if you're on Windows 7) and open it with your favorite text editor.
 
