@@ -76,7 +76,7 @@ Once it is downloaded (and if you downloaded the archive), extract the archive i
 
 Go into the bot's folder and then go into the "conf" folder. Here you'll see a "config.ini.sample" file, copy that and rename it as "config.ini", and open it in your favorite text editor.
 
-Before going into editing, here is some info on how this configuration file works. This configuration file is written in the INI format, which is like the one PHP uses. It's a very simple format, where basically you have settings in the form of "<setting name> = <setting value>". String values are surrounded by double quotes and comments are prefixed by a semicolon. Also, settings are divided in sections, which are enclosed in square brackets, for example `[general]`. An addition to the original INI format, an improvement has been made to the sections by using periods in sections names to be able to have multiple nested levels of settings. Now that we've got this going, let's start configuring.
+Before going into editing, here is some info on how this configuration file works. This configuration file is written in the INI format, which is like the one PHP uses. It's a very simple format, where basically you have settings in the form of "\<setting name\> = \<setting value\>". String values are surrounded by double quotes and comments are prefixed by a semicolon. Also, settings are divided in sections, which are enclosed in square brackets, for example `[general]`. An addition to the original INI format, an improvement has been made to the sections by using periods in sections names to be able to have multiple nested levels of settings. Now that we've got this going, let's start configuring.
 
 When opening the file, you'll be confronted with something like this :
 
