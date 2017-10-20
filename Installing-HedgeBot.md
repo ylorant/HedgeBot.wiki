@@ -1,5 +1,3 @@
-# Installing HedgeBot
-
 So you've decided to install HedgeBot on your channel. That's great, but the install procedure isn't that simple, and it will require to follow some steps described below. Take your time to read that, as doing a mistake can be easily made.
 
 *Note: This tutorial has been written completely using a Nintendo Pokémon Typing Adventure Wireless Keyboard.*
