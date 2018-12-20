@@ -87,7 +87,9 @@ basepath = conf
 backups = true
 
 [storage.data]
-type = memory
+type = json
+path = datafile.json
+backups = false
 
 [general]
 verbosity = 1
@@ -97,9 +99,20 @@ plugins = Currency
 [servers.twitch]
 address = irc.twitch.tv
 port = 6667
-name =
+name = 
 channels =
 password =
+
+[tikal]
+enabled = true
+address = 127.0.0.1
+port = 8081
+token = 
+tokenless = false
+
+[twitch.auth]
+clientId = 
+clientSecret =
 ```
 
 You can clearly see the 3 main sections defined in this configuration file. The first one is the `storage` section. It defines how configuration and persistent data (which need to be kept between bot restarts) is stored. There will be a dedicated page to explain how the storage system works. For this first setup, we will keep the default provided configuration. It saves the settings on files located in the "conf" folder, relative to **the folder where you start the bot from**, and it saves the data in memory, so all data will be erased when you restart the bot (but it's good for testing, you can go to file storage afterwards when you're ready to go live).
