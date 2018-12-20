@@ -1,7 +1,5 @@
 So you've decided to install HedgeBot on your channel. That's great, but the install procedure isn't that simple, and it will require to follow some steps described below. Take your time to read that, as doing a mistake can be easily made.
 
-*Note: This tutorial has been written completely using a Nintendo Pokémon Typing Adventure Wireless Keyboard.*
-
 ## Some info before installing
 
 Here is some general info about HedgeBot that is useful to know before beginning the installation of it. This bot is written in a programming language called **PHP** which has the particularity to be an interpreted **script language**. That means you don't get an executable program nice and ready to launch, but you get to download the bot's source code on your computer and then install an **interpreter** that understands this code to run it.
