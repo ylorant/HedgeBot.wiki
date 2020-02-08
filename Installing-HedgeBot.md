@@ -164,6 +164,7 @@ If the output seems incorrect to you **and** testing a command on the channel do
 
 If you want to launch HedgeBot like a Linux service, we recommand you to use systemd.
 The bot can work with it if you create your own service.
+It can be useful if your server crashed and relaunched automatically, relaunching defined services too, for example.
 Here a simple configured service :
 
 ```
