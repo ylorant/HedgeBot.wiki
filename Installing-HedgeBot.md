@@ -159,3 +159,32 @@ $ php hedgebot.php
 Now you can test that your bot is correctly launched by going into the channel you plugged it to, and trying to execute a command. For the sample configuration provided, the only activated plugin is the Currency plugin, so one available command is the `!coins` command, which is the default one set to get the amount of money you have. If your bot replies, then well done, your bot is configured !
 
 If the output seems incorrect to you **and** testing a command on the channel doesn't give a result, you should try to read carefully this tutorial again and check there isn't any mistakes in what you have done, and if there isn't any, feel free to report it on the *issues* page.
+
+## Install a service with systemd
+
+If you want to launch HedgeBot like a Linux service, we recommand you to use systemd.
+The bot can work with it if you create your own service.
+Here a simple configured service :
+
+```
+[Unit]
+Description=Hedgebot, PHP Twitch bot
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=on-failure
+RestartSec=1
+User=allowed_user
+WorkingDirectory=/absolute/path/to/HedgeBot
+ExecStart=/usr/bin/env php /absolute/path/to/HedgeBot/console bot:start
+
+[Install]
+WantedBy=multi-user.target
+WantedBy=network-online.target
+```
+
+Recent systemd versions can use relative paths but some Linux-based OS didn't use those recent systemd versions (soon, we hope ...).
+So, with absolute path, it will work for old and recent systemd versions.
