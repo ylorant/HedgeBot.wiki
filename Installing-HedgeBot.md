@@ -136,7 +136,7 @@ The next and last main configuration section is the `[servers]` section, which i
 Now, if you entered everything correctly (minimal settings to enter to allow it to start from the sample config is name, channels and password for the Twitch server), your bot should be ready to start. To start it, open a console (Command Prompt under Windows), go into the bot's folder, and run this command :
 
 ```
-php hedgebot.php
+php console bot:start
 ```
 
 If everything goes correctly, there should be some messages showing into the console :
