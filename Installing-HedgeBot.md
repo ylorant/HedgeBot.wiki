@@ -149,6 +149,7 @@ Basically, you can enable or disable it, change its address and port to call it 
 * `[twitch.auth]` section
 
 This section define client id and secret to connect HedgeBot to Twitch API (diffent than interact with Twitch chat, see below). It is used for a lot of things : get channels status and data, use Twitch admin channel features, ...
+To have your own clientId and secret, you must generate it by following [those instructions](https://dev.twitch.tv/docs/authentication/).
 
 * `[servers.twitch]` section
 
@@ -158,7 +159,7 @@ It is divided in subsections, one for each server the bot will connect to. One s
 
 `port` : The port of the address the bot will connect to. Usually for IRC, this port ranges from 6667 to 6669, with 6667 being the default.
 
-`name` : This is the name/login of the account the bot will use on this server.
+`name` : This is the name the bot will use on this server. It's not automatically the name/login of your Twitch account, it depends how you want to use it. But it's an required field for [IRC Protocol](https://tools.ietf.org/html/rfc1459).
 
 `channels` : This is the channel list the bot will connect to at launch, separated by commas, like the plugin list. Like for the plugins list, you can use spaces after the commas to be more clear.
 
