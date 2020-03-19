@@ -94,13 +94,6 @@ verbosity = 1
 pluginsDirectory = Plugins
 plugins = Currency
 
-[servers.twitch]
-address = irc.twitch.tv
-port = 6667
-name = 
-channels =
-password =
-
 [tikal]
 enabled = true
 address = 127.0.0.1
@@ -111,25 +104,64 @@ tokenless = false
 [twitch.auth]
 clientId = 
 clientSecret =
+
+[servers.twitch]
+address = irc.twitch.tv
+port = 6667
+name =
+channels =
+password =
+
+[plugin.Currency]
+currencyName = HedgebotCoin
+currencyNamePlural = HedgebotCoins
+statusCommand = money
+statusMessage = Hey @name, you have @total @currency !
+initialAmount = 100
+
+[plugin.Twitter]
+consumerApiKey=
+consumerSecretKey=
+oauthCallbackUrl=
+deleteSentTweets=false
+resetSentDelay=3600
 ```
 
-You can clearly see the 3 main sections defined in this configuration file. The first one is the `storage` section. It defines how configuration and persistent data (which need to be kept between bot restarts) is stored. There will be a dedicated page to explain how the storage system works. For this first setup, we will keep the default provided configuration. It saves the settings on files located in the "conf" folder, relative to **the folder where you start the bot from**, and it saves the data in memory, so all data will be erased when you restart the bot (but it's good for testing, you can go to file storage afterwards when you're ready to go live).
+You can clearly see the 6 main sections and 2 plugin sections defined in this configuration file.
+* `[storage.config]` and `[storage.data]` sections
+It defines how configuration and persistent data (which need to be kept between bot restarts) is stored. There will be a dedicated page to explain how the storage system works. For this first setup, we will keep the default provided configuration. It saves the settings on files located in the "conf" folder, relative to **the folder where you start the bot from**, and it saves the data in memory, so all data will be erased when you restart the bot (but it's good for testing, you can go to file storage afterwards when you're ready to go live).
 
-*Note; You'll see when you will start the bot that it will rewrite all the configuration into separated files and folders. This is to allow better separation of configuration sections. You can disable this rewriting by appending the configuration setting `readonly = true` into the confiug storage section. But this will prevent the bot from creating the default settings for each plugin you choose to enable. You could still copy them from the plugins' definition INI file, but it's easier to let the bot do this by itself.*
+> **Note**: You'll see when you will start the bot that it will rewrite all the configuration into separated files and folders. This is to allow better separation of configuration sections. You can disable this rewriting by appending the configuration setting `readonly = true` into the confiug storage section. But this will prevent the bot from creating the default settings for each plugin you choose to enable. You could still copy them from the plugins' definition INI file, but it's easier to let the bot do this by itself.
 
-Next section is the `[general]` section, which defines general settings about the bot. First you have the verbosity, which allows to set how many messages the bot will show about its status on the console. Basically, 1 and zero shows only important messages, while 2 and over will enable the verbose mode, thus showing all the messages exchanged between the bot and the server(s), along with additionnal debug messages for various events occuring on the bot.
+* `[general]` section
+
+It defines general settings about the bot. First you have the verbosity, which allows to set how many messages the bot will show about its status on the console. Basically, 1 and zero shows only important messages, while 2 and over will enable the verbose mode, thus showing all the messages exchanged between the bot and the server(s), along with additionnal debug messages for various events occuring on the bot.
 
 Next variable is `pluginsDirectory`, and it allows you to set the directory from which the plugins will be loaded. It's better to keep it at default if you don't plan to have multiple plugin versions running between multiple bot instances or other complicated things like that.
 
 The last parameter for this section is the `plugins` parameter, which is the main parameter you'll use in this section. It allows you to set what plugins the bot will load. Just enter the plugins you want to be loaded as a comma-separated list for this parameter (you can use spaces after the commas if you want to be clearer). To get the names of the plugins that can be loaded, you just have to go into the plugins directory, and check the folder names. Each folder represents a plugin, and the folder's name is what you have to use.
 
-The next and last main configuration section is the `[servers]` section, which is itself divided in subsections, one for each server the bot will connect to. One sub-section has been put for example, pre-configured for Twitch's IRC servers (which are used to interact with Twitch chat). On server settings section, you have basically 5 parameters :
+* `[tikal]` section
 
-- `address` : This is the address of the IRC server your bot will connect to. Usually it uses a domain  starting with "irc.".
-- `port` : The port of the address the bot will connect to. Usually for IRC, this port ranges from 6667 to 6669, with 6667 being the default.
-- `name` : This is the name/login of the account the bot will use on this server.
-- `channels` : This is the channel list the bot will connect to at launch, separated by commas, like the plugin list. Like for the plugins list, you can use spaces after the commas to be more clear.
-- `password` : This will be the OAuth token the bot will use to connect to the server. You can get this token by going onto the [Twitchapps TMI tool](https://twitchapps.com/tmi/) and generating a new token by logging in. The token is the string that begins with "oauth:".
+TO COMPLETE
+
+* `[twitch.auth]` section
+
+TO COMPLETE
+
+* `[servers.twitch]` section
+
+It is divided in subsections, one for each server the bot will connect to. One sub-section has been put for example, pre-configured for Twitch's IRC servers (which are used to interact with Twitch chat). On server settings section, you have basically 5 parameters :
+
+`address` : This is the address of the IRC server your bot will connect to. Usually it uses a domain  starting with "irc.".
+
+`port` : The port of the address the bot will connect to. Usually for IRC, this port ranges from 6667 to 6669, with 6667 being the default.
+
+`name` : This is the name/login of the account the bot will use on this server.
+
+`channels` : This is the channel list the bot will connect to at launch, separated by commas, like the plugin list. Like for the plugins list, you can use spaces after the commas to be more clear.
+
+`password` : This will be the OAuth token the bot will use to connect to the server. You can get this token by going onto the [Twitchapps TMI tool](https://twitchapps.com/tmi/) and generating a new token by logging in. The token is the string that begins with "oauth:".
 
 ## Starting the bot
 
