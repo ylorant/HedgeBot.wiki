@@ -143,11 +143,12 @@ The last parameter for this section is the `plugins` parameter, which is the mai
 
 * `[tikal]` section
 
-TO COMPLETE
+Tikal is an HTTP server and an API JSON server. It provide an API to interact with HedgeBot. [Hedgebot-admin](https://github.com/ylorant/Hedgebot-admin) use this API to control this bot.
+Basically, you can enable or disable it, change its address and port to call it and use a token system to enhance connections security. 
 
 * `[twitch.auth]` section
 
-TO COMPLETE
+This section define client id and secret to connect HedgeBot to Twitch API (diffent than interact with Twitch chat, see below). It is used for a lot of things : get channels status and data, use Twitch admin channel features, ...
 
 * `[servers.twitch]` section
 
