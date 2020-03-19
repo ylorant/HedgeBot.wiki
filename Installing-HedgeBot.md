@@ -164,6 +164,11 @@ It is divided in subsections, one for each server the bot will connect to. One s
 
 `password` : This will be the OAuth token the bot will use to connect to the server. You can get this token by going onto the [Twitchapps TMI tool](https://twitchapps.com/tmi/) and generating a new token by logging in. The token is the string that begins with "oauth:".
 
+To finish, don't forget to install dependencies with Composer :
+```
+composer install
+```
+
 ## Starting the bot
 
 Now, if you entered everything correctly (minimal settings to enter to allow it to start from the sample config is name, channels and password for the Twitch server), your bot should be ready to start. To start it, open a console (Command Prompt under Windows), go into the bot's folder, and run this command :
