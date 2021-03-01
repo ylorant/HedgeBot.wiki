@@ -172,6 +172,7 @@ composer install
 
 ## Event manager installation and configuration
 @TODO
+
 @see [Mercure Hub install](https://mercure.rocks/docs/hub/install) and [Mercure Hub config](https://mercure.rocks/docs/hub/config)
 
 ## Starting the bot
