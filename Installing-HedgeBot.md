@@ -170,6 +170,10 @@ To finish, don't forget to install dependencies with Composer :
 composer install
 ```
 
+## Event manager installation and configuration
+@TODO
+@see [Mercure Hub install](https://mercure.rocks/docs/hub/install) and [Mercure Hub config](https://mercure.rocks/docs/hub/config)
+
 ## Starting the bot
 
 Now, if you entered everything correctly (minimal settings to enter to allow it to start from the sample config is name, channels and password for the Twitch server), your bot should be ready to start. To start it, open a console (Command Prompt under Windows), go into the bot's folder, and run this command :
